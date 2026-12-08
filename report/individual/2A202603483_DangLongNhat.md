@@ -99,4 +99,4 @@ Khi chuyển sang dữ liệu thật, một mặt phẳng RANSAC toàn cục có
 
 ## Dùng AI
 
-Codex triển khai chín TODO, chạy thực nghiệm, kiểm lại bằng checker của lab và soạn bản báo cáo tham khảo từ tệp kết quả sinh ra.
+Codex chạy thực nghiệm, kiểm lại bằng checker.
